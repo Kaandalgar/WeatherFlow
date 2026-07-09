@@ -1,0 +1,43 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.block {
+  border-radius: var(--radius);
+  background: var(--surface-hover);
+  background-image: linear-gradient(
+    90deg,
+    var(--surface-hover) 0px,
+    var(--border) 40px,
+    var(--surface-hover) 80px
+  );
+  background-size: 600px 100%;
+  animation: shimmer 1.3s infinite linear;
+}
+
+.hero {
+  height: 300px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.chip {
+  height: 90px;
+  border-radius: var(--radius-sm);
+}
+
+.list {
+  height: 260px;
+}
+
+@media (max-width: 720px) {
+  .row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,20 @@
+# Node / React
+node_modules/
+dist/
+.env
+!.env.example
+
+# ASP.NET Core
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code / IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

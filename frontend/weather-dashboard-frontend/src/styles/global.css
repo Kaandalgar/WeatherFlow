@@ -1,0 +1,125 @@
+:root {
+  /* Light theme */
+  --bg: #f4f7fb;
+  --bg-gradient-1: #e8f1fd;
+  --bg-gradient-2: #f4f7fb;
+  --surface: #ffffff;
+  --surface-2: #f7f9fc;
+  --surface-hover: #eef3fa;
+  --border: #e3e9f2;
+  --text: #0f1b2d;
+  --text-muted: #5a6b82;
+  --text-subtle: #8a99ae;
+  --primary: #0ea5e9;
+  --primary-strong: #0284c7;
+  --primary-soft: #e0f2fe;
+  --accent: #f59e0b;
+  --danger: #ef4444;
+  --danger-soft: #fef2f2;
+  --shadow: 0 1px 2px rgba(15, 27, 45, 0.04), 0 8px 24px rgba(15, 27, 45, 0.06);
+  --shadow-sm: 0 1px 2px rgba(15, 27, 45, 0.05);
+  --radius: 18px;
+  --radius-sm: 12px;
+
+  /* Weather-based hero backgrounds */
+  --hero-text: #ffffff;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #0a0f1a;
+  --bg-gradient-1: #0e1626;
+  --bg-gradient-2: #0a0f1a;
+  --surface: #121b2c;
+  --surface-2: #16213540;
+  --surface-hover: #1b2740;
+  --border: #223049;
+  --text: #eaf1fb;
+  --text-muted: #9aabc4;
+  --text-subtle: #6b7c96;
+  --primary: #38bdf8;
+  --primary-strong: #0ea5e9;
+  --primary-soft: #0b2a3f;
+  --accent: #fbbf24;
+  --danger: #f87171;
+  --danger-soft: #2a1416;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  background-image: radial-gradient(
+      1200px 600px at 80% -10%,
+      var(--bg-gradient-1),
+      transparent 60%
+    ),
+    linear-gradient(180deg, var(--bg-gradient-1), var(--bg-gradient-2) 40%);
+  background-attachment: fixed;
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
